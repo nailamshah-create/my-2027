@@ -1,0 +1,10 @@
+{
+  "name": "My 2027 Personal Growth",
+  "short_name": "My 2027",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ed",
+  "theme_color": "#758b78",
+  "description": "A personal planner for spiritual growth, health, work, finances and wellbeing.",
+  "icons": []
+}
